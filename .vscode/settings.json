@@ -1,0 +1,5 @@
+{
+    "terminal.integrated.sendKeybindingsToShell": true,
+
+     "python.terminal.activateEnvironment": true
+}
